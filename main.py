@@ -55,3 +55,9 @@ elif opcion == "4":
 else:
         print("Opcion no valida")
 
+print("Historial")
+
+for operacion in operaciones:
+    print("-", operacion)
+
+print("Saldo final:", saldo)
