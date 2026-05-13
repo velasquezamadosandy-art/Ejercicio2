@@ -20,3 +20,6 @@ while True:
     print("2. Depositar dinero")
     print("3. Retirar dinero")
     print("4. Salir")
+
+opcion = input("Elige una opcion: ")
+
