@@ -23,3 +23,35 @@ while True:
 
 opcion = input("Elige una opcion: ")
 
+if opcion == "1":
+        print("Tu saldo actual es:", saldo)
+        operaciones = ["Consulta de saldo"]
+
+elif opcion == "2":
+        deposito = int(input("Ingrese el dinero a depositar: "))
+
+        if deposito > 0:
+            saldo = saldo + deposito
+            print("Deposito realizado")
+            print("Nuevo saldo:", saldo)
+            operaciones = ["Deposito realizado"]
+        else:
+            print("Monto invalido")
+
+elif opcion == "3":
+        retiro = int(input("Ingrese el dinero a retirar: "))
+
+        if retiro > 0 and retiro <= saldo:
+            saldo = saldo - retiro
+            print("Retiro realizado")
+            print("Nuevo saldo:", saldo)
+            operaciones = ["Retiro realizado"]
+        else:
+            print("Fondos insuficientes")
+
+elif opcion == "4":
+       print("Saliendo del programa...")
+
+else:
+        print("Opcion no valida")
+
