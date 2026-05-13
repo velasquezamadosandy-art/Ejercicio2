@@ -10,8 +10,6 @@
 # if / elif / else para elegir opciones
 # y for para mostrar el historial de operaciones.
 
-# Cajero automatico
-
 saldo = 1000
 operaciones = []
 
@@ -22,4 +20,3 @@ while True:
     print("2. Depositar dinero")
     print("3. Retirar dinero")
     print("4. Salir")
-
